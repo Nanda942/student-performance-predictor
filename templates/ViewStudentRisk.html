@@ -1,0 +1,6 @@
+<form method="post" action="ViewStudentRiskAction">
+    {% csrf_token %}
+    Student Username:
+    <input type="text" name="sname">
+    <input type="submit" value="Predict Risk">
+</form>
